@@ -39,3 +39,15 @@ Raw Document Corpus
 [Phase 3: Optimization & Evaluation]
   ├── Index Pruning / Clustering / Query Refinement
   └── Precision@K, Recall & Query Latency Benchmarking
+
+---
+
+# 1. Clone the repository
+git clone [https://github.com/SabaJazi/IR-Engine.git](https://github.com/SabaJazi/IR-Engine.git)
+cd IR-Engine
+
+# 2. Install dependencies
+pip install numpy pandas scikit-learn nltk jupyter
+
+# 3. Launch notebooks
+jupyter notebook
