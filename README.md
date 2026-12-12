@@ -45,14 +45,14 @@ Raw Document Corpus
 
 ## Quickstart
 
-# 1. Clone the repository
+### 1. Clone the repository
 git clone [https://github.com/SabaJazi/IR-Engine.git](https://github.com/SabaJazi/IR-Engine.git)
 cd IR-Engine
 
-# 2. Install dependencies
+### 2. Install dependencies
 pip install numpy pandas scikit-learn nltk jupyter
 
-# 3. Launch notebooks
+### 3. Launch notebooks
 jupyter notebook
 
 
