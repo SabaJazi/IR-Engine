@@ -41,6 +41,7 @@ Raw Document Corpus
   └── Precision@K, Recall & Query Latency Benchmarking
 
 ---
+## Quickstart
 
 # 1. Clone the repository
 git clone [https://github.com/SabaJazi/IR-Engine.git](https://github.com/SabaJazi/IR-Engine.git)
