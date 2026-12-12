@@ -39,8 +39,10 @@ Raw Document Corpus
 [Phase 3: Optimization & Evaluation]
   ├── Index Pruning / Clustering / Query Refinement
   └── Precision@K, Recall & Query Latency Benchmarking
+```
 
 ---
+
 ## Quickstart
 
 # 1. Clone the repository
@@ -52,3 +54,6 @@ pip install numpy pandas scikit-learn nltk jupyter
 
 # 3. Launch notebooks
 jupyter notebook
+
+
+
