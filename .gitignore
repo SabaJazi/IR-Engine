@@ -24,7 +24,6 @@ dist/
 Thumbs.db
 
 # Raw corpus archives & extracted data directories
-*.zip
 IR-Documents/
 Query-Documents/
 data/raw/
