@@ -1,0 +1,44 @@
+# Python environments & cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook artifacts
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Raw corpus archives & extracted data directories
+*.zip
+IR-Documents/
+Query-Documents/
+data/raw/
+
+# Generated index & retrieval output artifacts
+parser_output*.txt
+forward_index*.txt
+inverted_index*.txt
+tf_idf_index*.txt
+q_forward_index*.txt
+q_inverted_index*.txt
+q_tf_idf_index*.txt
+title_output.txt
+title&description _output.txt
+title&narrative _output.txt
+outputs/
+results/
