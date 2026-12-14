@@ -80,7 +80,7 @@ def Indexer(filename):
                     inverted_index[word_id][int(word_list[doc_no])] += 1
                 else: 
                     inverted_index[word_id].update({int(word_list[doc_no]): 1})            
-                    df_dict[word_id]=+1
+                    df_dict[word_id]+=1
                   
                         
             else:
@@ -187,7 +187,7 @@ def q_Indexer(filename):
                     q_inverted_index[word_id][int(q_num_id[q_num])] += 1
                 else: 
                     q_inverted_index[word_id].update({int(q_num_id[q_num]): 1})            
-                    q_df_dict[word_id]=+1
+                    q_df_dict[word_id]+=1
                   
                         
             else:
@@ -219,7 +219,7 @@ def q_Indexer(filename):
                     q_inverted_index2[word_id][int(q_num_id2[q_num])] += 1
                 else: 
                     q_inverted_index2[word_id].update({int(q_num_id2[q_num]): 1})            
-                    q_df_dict2[word_id]=+1
+                    q_df_dict2[word_id]+=1
                   
                         
             else:
@@ -251,7 +251,7 @@ def q_Indexer(filename):
                     q_inverted_index3[word_id][int(q_num_id3[q_num])] += 1
                 else: 
                     q_inverted_index3[word_id].update({int(q_num_id3[q_num]): 1})            
-                    q_df_dict3[word_id]=+1
+                    q_df_dict3[word_id]+=1
                   
                         
             else:
@@ -495,7 +495,7 @@ def cosine_similarity(n):
             i+=1
         out = np.array(d_cosines).argsort()[-n:][::-1]
         
-        return(out)
+    return(out)
     
 def cosine_similarity2(n):
     d_cosines2 = []
@@ -532,7 +532,7 @@ def cosine_similarity3(n):
             i+=1
         out3 = np.array(d_cosines3).argsort()[-n:][::-1]
 
-        return(out3)
+    return(out3)
 
 
 # In[406]:
