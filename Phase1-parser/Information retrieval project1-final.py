@@ -13,7 +13,17 @@ from nltk.stem import PorterStemmer
 
 
 word_unique = []
-docno_dicts = {}    
+docno_dicts = {}  
+#-----------------------------unzip files----------
+# script_dir = Path('./Phase1-parser').resolve().parent
+zip_path = Path('Phase1-parser/Documents.zip')
+extract_dir = Path('Phase1-parser/extracted_documents')
+
+# Extract all files only if the folder doesn't already exist
+if not extract_dir.exists():
+    with zipfile.ZipFile(zip_path, 'r') as z:
+        z.extractall(extract_dir)
+    print(f"Extracted all files to {extract_dir}")
 #-----------------------------------reading stop word file to a list----------------------------------
 
 stop_w=[]
