@@ -27,6 +27,7 @@ Thumbs.db
 IR-Documents/
 Query-Documents/
 data/raw/
+Phase1-parser/extracted_documents/
 
 # Generated index & retrieval output artifacts
 parser_output*.txt
