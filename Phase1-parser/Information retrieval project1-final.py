@@ -2,14 +2,12 @@
 # coding: utf-8
 
 # In[5]:
-
-
+import io
+import zipfile
 import xml.etree.ElementTree as ElementTree
 import re
 from nltk.stem import PorterStemmer
-
-
-# In[6]:
+from pathlib import Path
 
 
 word_unique = []
@@ -28,13 +26,13 @@ if not extract_dir.exists():
 
 stop_w=[]
 
-with open('stopwordlist.txt', 'r') as f:   # Reading file
+with open('Phase1-parser/stopwordlist.txt', 'r') as f:   # Reading file
     stop_w.append( f.read().split())
-    
+
 #-----------------------------------the function that reads each file----------------------------------
 
 def file_parser(filename): 
-    with open(filename, 'r') as f:   
+    with open(extract_dir / filename, 'r') as f:   
         xml = f.read()
         
     xml = '<ROOT>' + xml + '</ROOT>'   # adding a root tag
